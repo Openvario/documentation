@@ -2,12 +2,12 @@
 
 Case and mechanical design files:
 
-| Asset | URL |
-|-------|-----|
-| Mechanics directory | [mechanics/](https://ftp.openvario.org/mechanics/) |
-| Mechanics archive | [mechanics.tar.gz](https://ftp.openvario.org/mechanics.tar.gz) |
-| FreeCAD model | [OV_Flight_Computer.FCStd](https://ftp.openvario.org/OV_Flight_Computer.FCStd) |
-| Variant housing zips | under [variants/](https://ftp.openvario.org/variants/) (e.g. `43rgb_housing.zip`, `57lvds_housing.zip`) |
+| Asset | File |
+|-------|------|
+| Mechanics archive | [mechanics.tar.gz](../files/mechanics.tar.gz) |
+| FreeCAD model | [OV_Flight_Computer.FCStd](../files/OV_Flight_Computer.FCStd) |
+| Sensorboard POM block | [POM_Block_Sensorboard.FCStd](../files/mechanics/POM_Block_Sensorboard.FCStd), [POM_Block_Sensorboard.stl](../files/mechanics/POM_Block_Sensorboard.stl) |
+| Variant housing zips | [43rgb_housing.zip](../files/variants/43rgb/43rgb_housing.zip), [57lvds_housing.zip](../files/variants/57lvds/57lvds_housing.zip), and more under `docs/files/variants/` |
 
 Panel cutout: [Installation](../installation/panel-cutout.md).
 

@@ -24,7 +24,8 @@ warning.
 |----------|----------|
 | Firmware 5.1.0 | [GitHub Releases](https://github.com/Openvario/OpenVario/releases) |
 | Project site | [openvario.de](https://openvario.de/) |
-| CAD / BOM / legacy images | [ftp.openvario.org](https://ftp.openvario.org/) |
+| CAD / schematics / BOM | in this repository: [Manufacturing](manufacturing/README.md) |
+| Legacy firmware images | [ftp.openvario.org/images/](https://ftp.openvario.org/images/) |
 
 Repository extras: `release_notes/`, `ug_openvario/` (legacy LaTeX),
 `dev_openvario/`. PDF build instructions:

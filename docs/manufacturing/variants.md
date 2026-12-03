@@ -10,7 +10,7 @@ The adapter board, housing, and firmware image name change with the panel.
 | Panel | PQ070WS01/02 | CH070OLDL-002 | CH057DLCL-002 | AM-480272… | AM-1280800… |
 | Variant name | openvario-7-PQ070 | openvario-7-CH070 | openvario-57lvds | openvario-43rgb | openvario-7-AM070 |
 | Resolution | 1024×600 | 800×480 | 640×480 | 480×272 | 1280×800 |
-| FTP CAD | [pq070/](https://ftp.openvario.org/variants/pq070/) | [ch070/](https://ftp.openvario.org/variants/ch070/) | [57lvds/](https://ftp.openvario.org/variants/57lvds/) | [43rgb/](https://ftp.openvario.org/variants/43rgb/) | — |
+| CAD | [pq070](../files/variants/pq070/pq070_adapterboard.zip) | [ch070](../files/variants/ch070/CH070OLDL-002_high_brightness_TEXIM_EUROPE.pdf) | [57lvds](../files/variants/57lvds/57lvds_housing.zip) | [43rgb](../files/variants/43rgb/43rgb_housing.zip) | — |
 
 Website overview with the display variant table:
 [Variants](https://openvario.de/html/variants.html).

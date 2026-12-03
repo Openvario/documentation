@@ -4,12 +4,10 @@ Assembly of the Cubieboard OpenVario: adapter board stacked on a Cubieboard,
 sensorboard, four-socket connectorboard, and sheet-metal case.
 
 Based on Guido Probst’s assembly guide of 1 December 2014,
-[CC BY-SA](https://ftp.openvario.org/Open%20Vario%20Assembly%20Guide.pdf).
+[CC BY-SA](../files/Open_Vario_Assembly_Guide.pdf).
 
 BOM, schematics, and variant CAD: [Manufacturing](../manufacturing/README.md).
 After assembly: [Installation guide](../installation/README.md).
-Separate 7″ assembly PDF:
-[Openvario_7in_assembly.pdf](https://ftp.openvario.org/Openvario_7in_assembly.pdf).
 
 ## Contents
 

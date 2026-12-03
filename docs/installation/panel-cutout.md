@@ -28,8 +28,7 @@ CH70/PQ70 housings are not published as STL on FTP.
 
 ![5.7″ 3D-printed housing](figures/ov-57-3d-print-housing.jpg)
 
-CAD references: [FreeCAD model](https://ftp.openvario.org/OV_Flight_Computer.FCStd),
-[7″ assembly PDF](ftp://ftp.openvario.org/Openvario_7in_assembly.pdf).
+CAD reference: [FreeCAD model](../files/OV_Flight_Computer.FCStd).
 
 ## Templates (1:1)
 

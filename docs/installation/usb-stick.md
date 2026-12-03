@@ -36,8 +36,8 @@ package updates (local `repo/`), and recovery images.
   [GitHub Releases](https://github.com/Openvario/OpenVario/releases) in
   `openvario/images/`.
 - **Recovery boot file (Cubieboard classic recovery):** place
-  `ov-recovery.itb` in `openvario/` (the directory itself). An older copy is
-  available at [ftp.openvario.org/recovery/](https://ftp.openvario.org/recovery/).
+  `ov-recovery.itb` in `openvario/` (the directory itself). The file is in
+  this repository: [ov-recovery.itb](../files/recovery/ov-recovery.itb).
 - **Package repository:** the FTP `opkg/` tree is empty. Flash a full image
   from GitHub, or supply a local `repo/` mirror.
 
