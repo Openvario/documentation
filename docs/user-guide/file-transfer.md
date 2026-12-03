@@ -25,7 +25,7 @@ Use a prepared [USB stick](../installation/usb-stick.md) (FAT32).
 | `openvario/upload/xcsoar/`         | Stick → device | Legacy XCSoar home (fallback)                  |
 | `openvario/download/XCSoarData/`   | Device → stick | Download / sync of XCSoar data (including IGC) |
 | `openvario/download/OpenSoarData/` | Device → stick | Same for OpenSoar                              |
-| `openvario/igc/`                   | Device → stick | Legacy IGC-only download on older menus        |
+| `openvario/igc/`                   | Device → stick | IGC logs via the **Download IGC** menu item    |
 | `openvario/maps/`                  | Stick → device | Bulk maps via older **Update Maps** menu       |
 
 Transfer scripts use `/usb/usbstick` as the mount point and

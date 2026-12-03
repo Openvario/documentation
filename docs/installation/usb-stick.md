@@ -19,6 +19,7 @@ package updates (local `repo/`), and recovery images.
     │   └── xcsoar/
     ├── upload/
     │   └── xcsoar/
+    ├── igc/
     └── images/
 ```
 
@@ -28,6 +29,7 @@ package updates (local `repo/`), and recovery images.
 | `repo/`     | Local opkg mirror for incremental **Update System**            |
 | `download/` | Files copied from the device (for example IGC under `xcsoar/`) |
 | `upload/`   | Files copied to the device (`xcsoar/` → XCSoar home)           |
+| `igc/`      | IGC flight logs copied by **Download IGC**; created on demand  |
 | `images/`   | Full SD images for recovery / **Flash SD Card**                |
 
 ## Preparing the stick
