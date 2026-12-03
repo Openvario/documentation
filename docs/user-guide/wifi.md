@@ -44,6 +44,15 @@ across hardware versions. Verify with `lsusb` on the device and report
 working VID/PID pairs to
 [issue #5](https://github.com/Openvario/documentation/issues/5).
 
+### Bluetooth (Cubieboard)
+
+The kernel enables USB Bluetooth (`btusb`, RFCOMM/BNEP/HIDP). Use a Bluetooth
+dongle or the Bluetooth side of a combo Wi-Fi/BT adapter:
+
+- The Wi-Fi side follows the chipset table above.
+- CSR-based dongles need no firmware; other chipsets may need the matching
+  `linux-firmware` package on the image.
+
 ## Connection procedure
 
 1. Insert the USB adapter (Cubieboard) or enable the onboard radio (CM4).
