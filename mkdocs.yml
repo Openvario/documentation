@@ -1,6 +1,6 @@
 site_name: OpenVario Documentation
 site_description: Manufacturing, assembly, installation, and user documentation for the OpenVario flight computer.
-site_url: https://openvario.github.io/documentation/
+site_url: https://openvario.de/documentation/
 repo_url: https://github.com/Openvario/documentation
 repo_name: Openvario/documentation
 copyright: OpenVario project contributors
@@ -65,8 +65,6 @@ extra_css:
   - stylesheets/openvario.css
 
 extra:
-  version:
-    provider: mike
   edit_uri: edit/master/
 
 markdown_extensions:
