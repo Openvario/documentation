@@ -21,6 +21,9 @@ pip install -r requirements-site.txt
 mkdocs serve   # local preview
 ```
 
+[pre-commit](https://pre-commit.com/) runs Prettier and the strict MkDocs
+build; install the hooks with `pre-commit install`.
+
 Pushes to `master` deploy to https://openvario.de/documentation/ over FTP
 (the same setup as the [website](https://github.com/Openvario/website)),
 via GitHub Actions.

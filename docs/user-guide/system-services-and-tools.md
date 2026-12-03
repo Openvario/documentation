@@ -8,11 +8,11 @@ Access via **Menu → Config → Configuration** → **System Services** or
 Start, stop, or restart installed units. Start also **enables** the unit across
 reboots; stop **disables** it.
 
-| Label | Unit | Purpose |
-|-------|------|---------|
-| **SSH server** | `dropbear.socket` | Remote shell |
-| **Sensors** | `sensord.socket` / `sensord.service` | Pressure / air data |
-| **Audio vario** | `variod.socket` / `variod.service` | Audio vario / STF tones |
+| Label           | Unit                                 | Purpose                 |
+| --------------- | ------------------------------------ | ----------------------- |
+| **SSH server**  | `dropbear.socket`                    | Remote shell            |
+| **Sensors**     | `sensord.socket` / `sensord.service` | Pressure / air data     |
+| **Audio vario** | `variod.socket` / `variod.service`   | Audio vario / STF tones |
 
 ### SSH
 
@@ -36,17 +36,17 @@ flight. Enable `variod` here if audio tones are absent. See
 
 Scripts under `/usr/libexec/xcsoar/system-tools/`.
 
-| Mode | Behaviour |
-|------|-----------|
-| **job** | Runs while XCSoar remains active |
+| Mode          | Behaviour                                         |
+| ------------- | ------------------------------------------------- |
+| **job**       | Runs while XCSoar remains active                  |
 | **exclusive** | XCSoar exits, the tool runs, then XCSoar restarts |
 
-| Tool | Notes |
-|------|--------|
+| Tool                        | Notes                                                                                                |
+| --------------------------- | ---------------------------------------------------------------------------------------------------- |
 | **Touchscreen calibration** | Exclusive. Touch each target; then set rotation again ([First boot](../installation/first-boot.md)). |
-| **Sensor calibration** | Still air; no flow into pressure ports. |
-| **Sensor initialization** | Clears sensorboard identity and calibration. Calibrate afterward. |
-| **System information** | Versions, addresses, service status. |
+| **Sensor calibration**      | Still air; no flow into pressure ports.                                                              |
+| **Sensor initialization**   | Clears sensorboard identity and calibration. Calibrate afterward.                                    |
+| **System information**      | Versions, addresses, service status.                                                                 |
 
 Portrait calibration fails on some panels (issue #451); use landscape first.
 Fallback: OVMenu **System → Calibrate Touch** (`ov-calibrate-ts.sh`).
@@ -65,10 +65,10 @@ input=none
 confirmation=required
 ```
 
-| Field | Meaning |
-|-------|---------|
-| `name` | List label |
-| `description` | Short summary |
-| `instructions` | Help text before run |
-| `mode` | `job` or `exclusive` |
+| Field          | Meaning                |
+| -------------- | ---------------------- |
+| `name`         | List label             |
+| `description`  | Short summary          |
+| `instructions` | Help text before run   |
+| `mode`         | `job` or `exclusive`   |
 | `confirmation` | for example `required` |

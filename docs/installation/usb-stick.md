@@ -22,13 +22,13 @@ package updates (local `repo/`), and recovery images.
     └── images/
 ```
 
-| Directory | Purpose |
-|-----------|---------|
-| `maps/` | Map files (`*.xcm` or compiled `.ipk`) for **Update Maps** |
-| `repo/` | Local opkg mirror for incremental **Update System** |
+| Directory   | Purpose                                                        |
+| ----------- | -------------------------------------------------------------- |
+| `maps/`     | Map files (`*.xcm` or compiled `.ipk`) for **Update Maps**     |
+| `repo/`     | Local opkg mirror for incremental **Update System**            |
 | `download/` | Files copied from the device (for example IGC under `xcsoar/`) |
-| `upload/` | Files copied to the device (`xcsoar/` → XCSoar home) |
-| `images/` | Full SD images for recovery / **Flash SD Card** |
+| `upload/`   | Files copied to the device (`xcsoar/` → XCSoar home)           |
+| `images/`   | Full SD images for recovery / **Flash SD Card**                |
 
 ## Preparing the stick
 

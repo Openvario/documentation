@@ -49,9 +49,9 @@
 }
 
 :root {
-  --md-primary-fg-color: #ffffff;         /* header bar: white like openvario.de */
+  --md-primary-fg-color: #ffffff; /* header bar: white like openvario.de */
   --md-primary-fg-color--dark: #ffffff;
-  --md-primary-bg-color: #3d4d58;         /* text on the white header */
+  --md-primary-bg-color: #3d4d58; /* text on the white header */
   --md-accent-fg-color: #0b5cab;
   --md-typeset-a-color: #0b5cab;
   --md-footer-bg-color: #f4f7f8;

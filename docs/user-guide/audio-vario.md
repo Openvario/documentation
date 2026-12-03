@@ -3,10 +3,10 @@
 With a [sensorboard](hardware-options.md), two daemons provide NMEA data to the
 flight application:
 
-| Daemon | Role |
-|--------|------|
-| **sensord** | Pressure sensors → NMEA |
-| **variod** | Audio vario / speed-to-fly tones |
+| Daemon      | Role                             |
+| ----------- | -------------------------------- |
+| **sensord** | Pressure sensors → NMEA          |
+| **variod**  | Audio vario / speed-to-fly tones |
 
 Enable or disable under [System Services](system-services-and-tools.md).
 XCSoar/OpenSoar control volume and MacCready from the user interface.
@@ -16,17 +16,17 @@ Without a sensorboard, use an external XCSoar-compatible variometer
 
 ## Sound hardware
 
-| Output | Notes |
-|--------|--------|
-| **Onboard amplifier and speaker** | Default (connectorboard cinch) |
-| **USB sound card** | Cubieboard images: select the device in ALSA / XCSoar audio |
+| Output                            | Notes                                                       |
+| --------------------------------- | ----------------------------------------------------------- |
+| **Onboard amplifier and speaker** | Default (connectorboard cinch)                              |
+| **USB sound card**                | Cubieboard images: select the device in ALSA / XCSoar audio |
 
 ## Configuration files
 
-| File | Daemon |
-|------|--------|
+| File                     | Daemon  |
+| ------------------------ | ------- |
 | `/opt/conf/sensord.conf` | sensord |
-| `/opt/conf/variod.conf` | variod |
+| `/opt/conf/variod.conf`  | variod  |
 
 Option reference: [Configuration](configuration.md).
 

@@ -8,11 +8,11 @@ follow that equipment’s documentation (for example Larus or XCVario).
 Sensorboard units provide three hose barbs on the case back
 ([Assembly](../assembly/README.md)):
 
-| Port | Connection |
-|------|------------|
-| Static | Aircraft static |
+| Port               | Connection                                                 |
+| ------------------ | ---------------------------------------------------------- |
+| Static             | Aircraft static                                            |
 | TEK / total energy | TEK probe or compensated static as installed on the glider |
-| Dynamic / pitot | Pitot (indicated airspeed) |
+| Dynamic / pitot    | Pitot (indicated airspeed)                                 |
 
 Label hoses at both ends. Keep runs short. Avoid sharp bends and tees that
 combine TEK with uncompensated static.

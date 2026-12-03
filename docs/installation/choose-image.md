@@ -8,13 +8,13 @@ image leaves the screen blank or unusable.
 
 Download from the [OpenVario 5.1.0 GitHub release](https://github.com/Openvario/OpenVario/releases/tag/5.1.0).
 
-| Board | Display | File |
-|-------|---------|------|
-| Cubieboard 2 | CH57 (5.7″) | `OV-5.1.0-CB2-CH57.img.gz` |
-| Cubieboard 2 | CH70 (7″ Texim) | `OV-5.1.0-CB2-CH70.img.gz` |
-| Cubieboard 2 | PQ70 (7″ Pixel Qi) | `OV-5.1.0-CB2-PQ70.img.gz` |
-| Raspberry Pi CM4 | CH57 | `OV-5.1.0-CM4-CH57.wic.bz2` (+ `.bmap`) |
-| Raspberry Pi CM4 | PQ70 | `OV-5.1.0-CM4-PQ70.wic.bz2` (+ `.bmap`) |
+| Board            | Display            | File                                    |
+| ---------------- | ------------------ | --------------------------------------- |
+| Cubieboard 2     | CH57 (5.7″)        | `OV-5.1.0-CB2-CH57.img.gz`              |
+| Cubieboard 2     | CH70 (7″ Texim)    | `OV-5.1.0-CB2-CH70.img.gz`              |
+| Cubieboard 2     | PQ70 (7″ Pixel Qi) | `OV-5.1.0-CB2-PQ70.img.gz`              |
+| Raspberry Pi CM4 | CH57               | `OV-5.1.0-CM4-CH57.wic.bz2` (+ `.bmap`) |
+| Raspberry Pi CM4 | PQ70               | `OV-5.1.0-CM4-PQ70.wic.bz2` (+ `.bmap`) |
 
 Release 5.1.0 provides Yocto Scarthgap whole-disk images, Linux 6.12,
 XCSoar 7.45.1, and OpenSoar 7.43-3.23.8 with an application selector. Full

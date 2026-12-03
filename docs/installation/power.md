@@ -6,9 +6,9 @@ Connect the OpenVario power port to the aircraft **12 V** bus (nominal).
 Classic builds accept approximately **8–20 V** and regulate to **5 V** logic
 ([Assembly](../assembly/README.md) for DC‑DC adjustment on self-built units).
 
-| Item | Value |
-|------|--------|
-| Computer alone | **&lt;500 mA @ 12 V** (≈6 W) |
+| Item              | Value                                                   |
+| ----------------- | ------------------------------------------------------- |
+| Computer alone    | **&lt;500 mA @ 12 V** (≈6 W)                            |
 | Inadequate supply | Resets or display blanking under load (CM4: issue #417) |
 
 Connector identification: [Hardware connectors](../user-guide/hardware-connectors.md).
@@ -28,10 +28,10 @@ on a straight-through cable
 
 ## On-device fuses
 
-| Location | Rating | Spare part (Farnell) |
-|----------|--------|----------------------|
-| Adapter main `F1` | **1.5 A** self-resetting | 1597003 |
-| Each RJ45 | **500 mA** | 1597001 |
+| Location          | Rating                   | Spare part (Farnell) |
+| ----------------- | ------------------------ | -------------------- |
+| Adapter main `F1` | **1.5 A** self-resetting | 1597003              |
+| Each RJ45         | **500 mA**               | 1597001              |
 
 See [Bill of materials](../manufacturing/bill-of-materials.md).
 

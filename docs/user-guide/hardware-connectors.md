@@ -13,28 +13,28 @@ sensorboard is fitted.
 
 ![Back panel (open housing)](../assembly/figures/done-back.png)
 
-| Port | Use |
-|------|-----|
-| 4× RJ45 | RS‑232, IGC pinout; FLARM / loggers / peers |
-| Cinch (SPK) | Speaker 4–32 Ω |
-| RJ12 (I2C) | Power + I2C external sensor |
-| 3.5 mm (1W) | One-wire temperature probe |
-| 2× USB | Sticks, Wi‑Fi, Stick Remote; extend one to the [panel](../installation/power.md#panel-usb) |
-| microSD slot | Cubieboard card access |
-| Ptot / Pstat / Ptek | Pitot / static / TEK ([Pneumatics](../installation/pneumatics.md)) |
+| Port                | Use                                                                                        |
+| ------------------- | ------------------------------------------------------------------------------------------ |
+| 4× RJ45             | RS‑232, IGC pinout; FLARM / loggers / peers                                                |
+| Cinch (SPK)         | Speaker 4–32 Ω                                                                             |
+| RJ12 (I2C)          | Power + I2C external sensor                                                                |
+| 3.5 mm (1W)         | One-wire temperature probe                                                                 |
+| 2× USB              | Sticks, Wi‑Fi, Stick Remote; extend one to the [panel](../installation/power.md#panel-usb) |
+| microSD slot        | Cubieboard card access                                                                     |
+| Ptot / Pstat / Ptek | Pitot / static / TEK ([Pneumatics](../installation/pneumatics.md))                         |
 
 ### RJ45 (IGC)
 
 Each jack is fused at **500 mA**. Pins **1–2** can supply **+12 V** to IGC
 peers on a 1:1 cable.
 
-| Pin | Function |
-|-----|----------|
-| 1–2 | +12 V (fused) |
+| Pin | Function                           |
+| --- | ---------------------------------- |
+| 1–2 | +12 V (fused)                      |
 | 3–4 | often unused on simple data cables |
-| 5 | RX (OpenVario receives) |
-| 6 | TX (OpenVario transmits) |
-| 7–8 | GND |
+| 5   | RX (OpenVario receives)            |
+| 6   | TX (OpenVario transmits)           |
+| 7–8 | GND                                |
 
 Not every peer is IGC; some must not take +12 V on 1–2. Each jack is a
 `ttyS*` in XCSoar **Devices**. Mapping depends on board revision; label the

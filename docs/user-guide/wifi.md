@@ -6,10 +6,10 @@ current images.
 
 ## Hardware
 
-| Platform | Radio |
-|----------|--------|
+| Platform         | Radio                                                                                   |
+| ---------------- | --------------------------------------------------------------------------------------- |
 | **Cubieboard 2** | No onboard Wi‑Fi; use a USB adapter (supported chipset and firmware) or phone tethering |
-| **CM4** | Onboard Wi‑Fi; USB adapter also supported |
+| **CM4**          | Onboard Wi‑Fi; USB adapter also supported                                               |
 
 Hot-plug keeps a stable `wlan*` name (`openvario-wifi-link`).
 
@@ -17,12 +17,12 @@ Hot-plug keeps a stable `wlan*` name (`openvario-wifi-link`).
 
 Select by chipset, not brand:
 
-| Family | Driver / notes | Firmware on the image |
-|--------|----------------|--------------------------|
-| Realtek | `rtl8xxxu` (8188/8192/…) | `rtl8188`, `rtl8192`, `rtl8712`, `rtl8723`, `rtl8821` |
-| Ralink | `rt2800usb` / RT53xx (**RT5370** historically reliable) | `linux-firmware-ralink` |
-| MediaTek | `mt7601u`, `mt76x0u` | image firmware |
-| USB Ethernet | RTL8150/8152, … | — |
+| Family       | Driver / notes                                          | Firmware on the image                                 |
+| ------------ | ------------------------------------------------------- | ----------------------------------------------------- |
+| Realtek      | `rtl8xxxu` (8188/8192/…)                                | `rtl8188`, `rtl8192`, `rtl8712`, `rtl8723`, `rtl8821` |
+| Ralink       | `rt2800usb` / RT53xx (**RT5370** historically reliable) | `linux-firmware-ralink`                               |
+| MediaTek     | `mt7601u`, `mt76x0u`                                    | image firmware                                        |
+| USB Ethernet | RTL8150/8152, …                                         | —                                                     |
 
 If it does not associate, try another chipset from this table, or install
 the missing firmware package.

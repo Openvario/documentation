@@ -4,8 +4,8 @@ The BOMs are kept as CSV in this repository, one per board, in two revisions.
 They were converted from the spreadsheets originally published on the FTP
 archive (2014-11-27, 2016-05-30).
 
-| Revision | Flight computer | Adapterboard | Connectorboard | Sensorboard | Housing |
-|----------|-----------------|--------------|----------------|-------------|---------|
+| Revision   | Flight computer                                       | Adapterboard                           | Connectorboard                           | Sensorboard                           | Housing                           |
+| ---------- | ----------------------------------------------------- | -------------------------------------- | ---------------------------------------- | ------------------------------------- | --------------------------------- |
 | 2014-11-27 | [CSV](bom/2014-11-27/openvario-7-flight-computer.csv) | [CSV](bom/2014-11-27/adapterboard.csv) | [CSV](bom/2014-11-27/connectorboard.csv) | [CSV](bom/2014-11-27/sensorboard.csv) | [CSV](bom/2014-11-27/housing.csv) |
 | 2016-05-30 | [CSV](bom/2016-05-30/openvario-7-flight-computer.csv) | [CSV](bom/2016-05-30/adapterboard.csv) | [CSV](bom/2016-05-30/connectorboard.csv) | [CSV](bom/2016-05-30/sensorboard.csv) | [CSV](bom/2016-05-30/housing.csv) |
 

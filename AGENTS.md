@@ -38,6 +38,10 @@ In short:
   mkdocs serve                           # local preview
   ```
 
+- pre-commit runs Prettier and the strict build on every commit; install it
+  with `pre-commit install` and run `pre-commit run --all-files` after bulk
+  edits.
+
 - Use links that resolve both on GitHub and in the built site: relative links,
   `README.md` targets instead of directory URLs.
 - Styling (palette, fonts, logo) mirrors openvario.de: fonts live in

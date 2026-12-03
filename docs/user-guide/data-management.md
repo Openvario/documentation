@@ -14,14 +14,14 @@ Also on Stick Remote menus that list Data Management.
 
 ## Menu entries
 
-| Entry | Purpose |
-|-------|---------|
-| **Navigation & Flight Resources** | Site files: maps, waypoints, airspace, and related paths |
-| **Download manager** | Download maps and other repository files when online |
-| **Export flights** | Copy IGC / flight logs to chosen storage (for example USB) |
-| **Import data** | Copy selected files from USB (or other storage) into XCSoar’s data tree |
-| **Backup manager** | Create a full data backup archive, or restore one |
-| **Advanced File Explorer** | Browse files under the data path |
+| Entry                             | Purpose                                                                 |
+| --------------------------------- | ----------------------------------------------------------------------- |
+| **Navigation & Flight Resources** | Site files: maps, waypoints, airspace, and related paths                |
+| **Download manager**              | Download maps and other repository files when online                    |
+| **Export flights**                | Copy IGC / flight logs to chosen storage (for example USB)              |
+| **Import data**                   | Copy selected files from USB (or other storage) into XCSoar’s data tree |
+| **Backup manager**                | Create a full data backup archive, or restore one                       |
+| **Advanced File Explorer**        | Browse files under the data path                                        |
 
 Data is on the data partition at `/home/root/data/XCSoarData`, not under
 `~/.xcsoar`.

@@ -1,16 +1,16 @@
 # Sample installation
 
-Example system: OpenVario with AIR ACD, Larus *or* XCVario, and optional FLARM.
+Example system: OpenVario with AIR ACD, Larus _or_ XCVario, and optional FLARM.
 Not an airframe drawing. Follow each peer device's manual.
 
 Related: [System planning](system-planning.md).
 
-| Unit | Role |
-|------|------|
-| **OpenVario** | Navigation computer (XCSoar); optional sensorboard |
-| **AIR ACD** | Radio and Mode‑S control (driver `ACD`) |
-| **Larus** or **XCVario** | External variometer (one device) |
-| **FLARM** | Optional traffic / GPS on RJ45 |
+| Unit                     | Role                                               |
+| ------------------------ | -------------------------------------------------- |
+| **OpenVario**            | Navigation computer (XCSoar); optional sensorboard |
+| **AIR ACD**              | Radio and Mode‑S control (driver `ACD`)            |
+| **Larus** or **XCVario** | External variometer (one device)                   |
+| **FLARM**                | Optional traffic / GPS on RJ45                     |
 
 Wire the radio and transponder to the ACD as in the AIR documentation.
 XCSoar uses serial to the ACD (frequency and squawk).
@@ -36,12 +36,12 @@ Remote, or keyboard ([Power](power.md#panel-usb)).
 
 **With sensorboard**
 
-| Device | Driver | Port |
-|--------|--------|------|
-| A | OpenVario | TCP **4352** |
-| B | Larus or XCVario | assigned `ttyS*` |
-| C | ACD | assigned `ttyS*` |
-| D | FLARM | remaining `ttyS*` |
+| Device | Driver           | Port              |
+| ------ | ---------------- | ----------------- |
+| A      | OpenVario        | TCP **4352**      |
+| B      | Larus or XCVario | assigned `ttyS*`  |
+| C      | ACD              | assigned `ttyS*`  |
+| D      | FLARM            | remaining `ttyS*` |
 
 **Without sensorboard:** place the external variometer or GPS on Device A; do
 not configure OpenVario TCP —

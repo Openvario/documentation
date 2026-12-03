@@ -7,11 +7,11 @@ Do this before cutting the panel.
 Measure the front of the unit to be installed. Display variants use different
 cutouts and are not interchangeable.
 
-| Class | Face (typical, mm) | Depth class (mm) |
-|-------|--------------------|------------------|
-| 5.7″ aluminium front | 133.4 × 104.8 | plate 10; case ≈62 (3D-print) or ≈80 (sheet-metal / SteFly) |
-| 4.3″ | 126.5 × 72.5 | case ≈103 |
-| Classic 7″ | 169 × 106.5 | **80.2** |
+| Class                | Face (typical, mm) | Depth class (mm)                                            |
+| -------------------- | ------------------ | ----------------------------------------------------------- |
+| 5.7″ aluminium front | 133.4 × 104.8      | plate 10; case ≈62 (3D-print) or ≈80 (sheet-metal / SteFly) |
+| 4.3″                 | 126.5 × 72.5       | case ≈103                                                   |
+| Classic 7″           | 169 × 106.5        | **80.2**                                                    |
 
 - Behind-panel clearance must cover the full **case** depth, not the front
   plate alone.
@@ -23,12 +23,12 @@ Templates and figures: [Panel cutout](panel-cutout.md).
 
 ## Power consumption and supply
 
-| Item | Value |
-|------|--------|
-| Aircraft bus | **12 V** nominal (≈**8–20 V** into the classic DC‑DC converter) |
-| Computer alone | **&lt;500 mA** (≈6 W) |
-| Each RJ45 accessory powered from OpenVario | up to **500 mA** (on-device fuse) |
-| On-device main limit | **1.5 A** polyfuse |
+| Item                                       | Value                                                           |
+| ------------------------------------------ | --------------------------------------------------------------- |
+| Aircraft bus                               | **12 V** nominal (≈**8–20 V** into the classic DC‑DC converter) |
+| Computer alone                             | **&lt;500 mA** (≈6 W)                                           |
+| Each RJ45 accessory powered from OpenVario | up to **500 mA** (on-device fuse)                               |
+| On-device main limit                       | **1.5 A** polyfuse                                              |
 
 Sum the computer draw and any load supplied through RJ45 +12 V. Equipment with
 an independent aircraft supply (radio, transponder, many FLARM units, ACD)
