@@ -57,6 +57,13 @@ In short:
   instead of linking to ftp.openvario.org. Add new referenced downloads there;
   only link the FTP archive when no single file exists to vendor.
 
+## Commit messages
+
+Follow the XCSoar convention: `<scope>: <Imperative summary>` on one line,
+no trailing period. The scope is a path or component (`docs/`,
+`docs/installation:`, `site:`, `AGENTS.md:`). Use an optional prose body
+explaining the reasoning; no bullet lists in the body, no trailers.
+
 ## Workflows
 
 - `.github/workflows/site-ci.yml` runs the strict build on pull requests.
