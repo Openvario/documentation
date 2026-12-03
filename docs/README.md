@@ -27,6 +27,6 @@ warning.
 | CAD / schematics / BOM | in this repository: [Manufacturing](manufacturing/README.md)       |
 | Legacy firmware images | [ftp.openvario.org/images/](https://ftp.openvario.org/images/)     |
 
-Repository extras: `release_notes/`, `ug_openvario/` (legacy LaTeX),
-`dev_openvario/`. PDF build instructions:
+Legacy LaTeX sources: `legacy/release_notes/`, `legacy/ug_openvario/`,
+`legacy/dev_openvario/`. PDF build instructions:
 [README](https://github.com/Openvario/documentation#readme).

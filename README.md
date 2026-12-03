@@ -46,14 +46,16 @@ the site to openvario.de over FTP, the same mechanism as the
 
 ## Legacy artifacts
 
-The repository also carries the legacy LaTeX sources:
+The LaTeX sources live under [`legacy/`](legacy/):
 
-- `ug_openvario/` — the old user guide, superseded by the Markdown tree
-- `release_notes/` — firmware release notes, built by
+- `legacy/ug_openvario/` — the old user guide, superseded by the Markdown tree
+- `legacy/release_notes/` — firmware release notes, built by
   [`tools/rel_notes_gen`](tools/rel_notes_gen)
-- `dev_openvario/` — developer documentation
+- `legacy/dev_openvario/` — developer documentation
+- `legacy/style/` — shared LaTeX style files
 
-To build the LaTeX PDFs, install the toolchain and run `make pdf`:
+To build the LaTeX PDFs, install the toolchain and run `make pdf` from the
+repository root:
 
 ```sh
 sudo apt install make texlive-latex-extra texlive-plain-generic imagemagick

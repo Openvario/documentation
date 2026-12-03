@@ -1,4 +1,4 @@
-SUBDIRS = ug_openvario dev_openvario release_notes
+SUBDIRS = legacy/ug_openvario legacy/dev_openvario legacy/release_notes
      
 .PHONY: pdf $(SUBDIRS)
      
