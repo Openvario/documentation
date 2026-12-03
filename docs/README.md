@@ -6,6 +6,7 @@
 | [Assembly](assembly/README.md)           | Builders             | Cubieboard mechanical and electrical assembly                      |
 | [Installation](installation/README.md)   | Pilots / maintainers | Panel fit, power, pneumatics, wiring, firmware, checklist          |
 | [User guide](user-guide/README.md)       | Pilots / maintainers | Operation, network, services, connectors, options, troubleshooting |
+| [Developer](developer/README.md)         | Developers           | Building a software image, release rules                           |
 
 [Troubleshooting](user-guide/troubleshooting.md) ·
 [Hardware options](user-guide/hardware-options.md) ·

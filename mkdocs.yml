@@ -60,6 +60,10 @@ nav:
       - user-guide/hardware-connectors.md
       - user-guide/troubleshooting.md
       - user-guide/further-reading.md
+  - Developer:
+      - developer/README.md
+      - developer/build-image.md
+      - developer/release-rules.md
 
 extra_css:
   - stylesheets/openvario.css
