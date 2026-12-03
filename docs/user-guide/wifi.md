@@ -27,6 +27,23 @@ Select by chipset, not brand:
 If it does not associate, try another chipset from this table, or install
 the missing firmware package.
 
+### Adapters currently sold
+
+Adapters built on the supported chipsets are still in production. Examples
+checked as of 2026:
+
+| Adapter                                                                         | Chipset    | Driver      | Note                                                          |
+| ------------------------------------------------------------------------------- | ---------- | ----------- | ------------------------------------------------------------- |
+| Generic RT5370 dongle (LOTEKOO and similar, sold for Raspberry Pi / IPTV boxes) | RT5370     | `rt2800usb` | The classic choice; 2.4 GHz 802.11n, external antenna         |
+| Edimax EW-7811Un                                                                | RTL8188CUS | `rtl8xxxu`  | Nano; known to work (VID 7392 PID 7811, issue #5)             |
+| TP-Link TL-WN725N (v2/v3)                                                       | RTL8188EU  | `rtl8xxxu`  | Chipset changed between hardware versions — check the sticker |
+| Generic MT7601 nano dongle (CF-WU710N and similar)                              | MT7601U    | `mt7601u`   | Sold under many brandless names                               |
+
+Brand names are unreliable: the same model ships with different chipsets
+across hardware versions. Verify with `lsusb` on the device and report
+working VID/PID pairs to
+[issue #5](https://github.com/Openvario/documentation/issues/5).
+
 ## Connection procedure
 
 1. Insert the USB adapter (Cubieboard) or enable the onboard radio (CM4).
