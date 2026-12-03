@@ -11,5 +11,6 @@ figures/*.pdf
 
 # Vendored hardware assets from the FTP archive
 !docs/files/**
+!docs/installation/figures/cutouts/*.pdf
 *.out
 .venv-site/
