@@ -64,6 +64,7 @@ nav:
       - developer/README.md
       - developer/build-image.md
       - developer/release-rules.md
+      - developer/repositories.md
 
 extra_css:
   - stylesheets/openvario.css

@@ -48,16 +48,16 @@ bitbake openvario-image
 
 ## Machines
 
-| Machine       | Hardware                                       |
-| ------------- | ---------------------------------------------- |
-| `ov-cb2-am43` | Cubieboard 2 with AM43 display                 |
-| `ov-cb2-ch57` | Cubieboard 2 with CH57 display                 |
-| `ov-cb2-ch70` | Cubieboard 2 with CH70 display                 |
-| `ov-cb2-pq70` | Cubieboard 2 with PQ70 display                 |
-| `ov-cb2-*-s`  | Cubieboard 2 with the DS2 adapter board        |
-| `ov-cm4-ch57` | Raspberry Pi CM4 with CH57 display (testing)   |
-| `ov-cm4-pq70` | Raspberry Pi CM4 with PQ70 display (testing)   |
-| `ov-rpi4`     | Raspberry Pi 4 (development only)              |
+| Machine       | Hardware                                     |
+| ------------- | -------------------------------------------- |
+| `ov-cb2-am43` | Cubieboard 2 with AM43 display               |
+| `ov-cb2-ch57` | Cubieboard 2 with CH57 display               |
+| `ov-cb2-ch70` | Cubieboard 2 with CH70 display               |
+| `ov-cb2-pq70` | Cubieboard 2 with PQ70 display               |
+| `ov-cb2-*-s`  | Cubieboard 2 with the DS2 adapter board      |
+| `ov-cm4-ch57` | Raspberry Pi CM4 with CH57 display (testing) |
+| `ov-cm4-pq70` | Raspberry Pi CM4 with PQ70 display (testing) |
+| `ov-rpi4`     | Raspberry Pi 4 (development only)            |
 
 The compressed image lands in `tmp/deploy/images/<machine>/` as
 `OV-<version>-<machine>.img.gz`; see [release rules](release-rules.md) for the
