@@ -21,8 +21,8 @@ In short:
 
 ## Structure
 
-- Nav order is Manufacturing, Assembly, Installation, User guide — defined
-  explicitly in `mkdocs.yml`. Keep it when adding pages.
+- Nav order is Manufacturing, Assembly, Installation, User guide, Developer —
+  defined explicitly in `mkdocs.yml`. Keep it when adding pages.
 - Each section has a `README.md` as its landing page; pages start with what
   they cover, then notices, then procedure or tables.
 - Cross-link related pages instead of duplicating long tables (pinouts,
