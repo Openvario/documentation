@@ -18,7 +18,7 @@ Download from the [OpenVario 5.1.0 GitHub release](https://github.com/Openvario/
 
 Release 5.1.0 provides Yocto Scarthgap whole-disk images, Linux 6.12,
 XCSoar 7.45.1, and OpenSoar 7.43-3.23.8 with an application selector. Full
-notes: [release_notes](../../release_notes/).
+notes: [release_notes](https://github.com/Openvario/documentation/tree/master/release_notes/).
 
 ## Legacy FTP images
 

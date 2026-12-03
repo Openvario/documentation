@@ -9,3 +9,4 @@ figures/*.pdf
 *.pdf
 *.gz
 *.out
+.venv-site/

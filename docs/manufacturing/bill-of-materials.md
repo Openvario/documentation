@@ -1,15 +1,22 @@
 # Bill of materials
 
-Published BOMs on the FTP archive:
+The BOMs are kept as CSV in this repository, one per board, in two revisions.
+They were converted from the spreadsheets originally published on the FTP
+archive (2014-11-27, 2016-05-30).
 
-| File | Date | Notes |
-|------|------|-------|
-| [Bill_of_Material_20141127.xlsx](https://ftp.openvario.org/Bill_of_Material_20141127.xlsx) | 2014-11-27 | Early Cubieboard build |
-| [Bill_of_Material_2016_30_May.xls](https://ftp.openvario.org/Bill_of_Material_2016_30_May.xls) | 2016-05-30 | Later revision |
+| Revision | Flight computer | Adapterboard | Connectorboard | Sensorboard | Housing |
+|----------|-----------------|--------------|----------------|-------------|---------|
+| 2014-11-27 | [CSV](bom/2014-11-27/openvario-7-flight-computer.csv) | [CSV](bom/2014-11-27/adapterboard.csv) | [CSV](bom/2014-11-27/connectorboard.csv) | [CSV](bom/2014-11-27/sensorboard.csv) | [CSV](bom/2014-11-27/housing.csv) |
+| 2016-05-30 | [CSV](bom/2016-05-30/openvario-7-flight-computer.csv) | [CSV](bom/2016-05-30/adapterboard.csv) | [CSV](bom/2016-05-30/connectorboard.csv) | [CSV](bom/2016-05-30/sensorboard.csv) | [CSV](bom/2016-05-30/housing.csv) |
+
+The 2016 revision supersedes 2014. Its differences include: the ADS1110
+Farnell part number corrected to **1206859** (1135959 was wrong; the ADS1100
+also works as an alternative), added alternate parts on the adapterboard, and
+updated housing hardware. Confirm against the CSV for the board revision.
 
 ## Common across variants
 
-Confirm against the spreadsheet for the board revision:
+Confirm against the CSV for the board revision:
 
 - Cubieboard 2 or CM4
 - Adapter board for the display
@@ -18,5 +25,5 @@ Confirm against the spreadsheet for the board revision:
 - Case / plates, LCD + touch, hose barbs, speaker (4–32 Ω)
 - Fuses: **1.5 A** main, **500 mA**/RJ45 ([Power](../installation/power.md))
 
-[Schematics](schematics-and-pcb.md) · [Assembly](../assembly/) ·
+[Schematics](schematics-and-pcb.md) · [Assembly](../assembly/README.md) ·
 [Connectors](../user-guide/hardware-connectors.md)

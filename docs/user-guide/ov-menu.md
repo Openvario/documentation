@@ -18,7 +18,7 @@ the default flight application starts.
 | Restart / Power off | Reboot / shutdown |
 
 Menu labels vary by image. Release 5.1.0 adds OpenSoar and a split system menu —
-[release notes](../../release_notes/release_510.tex).
+[release notes](https://github.com/Openvario/documentation/blob/master/release_notes/release_510.tex).
 
 Touch and rotation: [First boot](../installation/first-boot.md).
 Updates: [Update and recovery](../installation/update-and-recovery.md).

@@ -14,7 +14,7 @@ Panel cutout: [Installation](../installation/panel-cutout.md).
 ## Assembly photos
 
 Step-by-step photos for the Cubieboard sheet-metal build are in the
-[Assembly guide](../assembly/).
+[Assembly guide](../assembly/README.md).
 
 ## Photo archive
 

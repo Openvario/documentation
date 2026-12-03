@@ -17,7 +17,7 @@ them and name the matching firmware images.
 
 | Resource | Location |
 |----------|----------|
-| BOM spreadsheets | [ftp.openvario.org](https://ftp.openvario.org/) root |
+| BOMs (CSV) | [bill-of-materials.md](bill-of-materials.md) |
 | Schematics | [schematics.tar.gz](https://ftp.openvario.org/schematics.tar.gz) |
 | Sensorboard CAD | [Sensorboard.zip](https://ftp.openvario.org/Sensorboard.zip) |
 | FreeCAD model | [OV_Flight_Computer.FCStd](https://ftp.openvario.org/OV_Flight_Computer.FCStd) |

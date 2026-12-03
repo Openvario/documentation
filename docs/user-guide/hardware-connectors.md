@@ -3,7 +3,7 @@
 Connector layouts vary by display housing. Incorrect power connections can
 damage OpenVario and peer equipment.
 [Power](../installation/power.md) · [Variants](../manufacturing/variants.md) ·
-[Assembly](../assembly/).
+[Assembly](../assembly/README.md).
 
 ## Open connectorboard (Cubieboard builds)
 

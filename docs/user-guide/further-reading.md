@@ -15,7 +15,7 @@
 | FTP archive | [ftp.openvario.org](https://ftp.openvario.org/) |
 | Legacy wiki | [openvario.org](https://www.openvario.org/) |
 
-In this repository: [Installation](../installation/),
+In this repository: [Installation](../installation/README.md),
 [Hardware options](hardware-options.md),
 [Troubleshooting](troubleshooting.md),
-[release_notes](../../release_notes/).
+[release_notes](https://github.com/Openvario/documentation/tree/master/release_notes/).

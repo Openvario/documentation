@@ -2,10 +2,10 @@
 
 | Section | Audience | Contents |
 |---------|----------|----------|
-| [Manufacturing](manufacturing/) | Builders | BOM, schematics, PCB, mechanics, variants |
-| [Assembly](assembly/) | Builders | Cubieboard mechanical and electrical assembly |
-| [Installation](installation/) | Pilots / maintainers | Panel fit, power, pneumatics, wiring, firmware, checklist |
-| [User guide](user-guide/) | Pilots / maintainers | Operation, network, services, connectors, options, troubleshooting |
+| [Manufacturing](manufacturing/README.md) | Builders | BOM, schematics, PCB, mechanics, variants |
+| [Assembly](assembly/README.md) | Builders | Cubieboard mechanical and electrical assembly |
+| [Installation](installation/README.md) | Pilots / maintainers | Panel fit, power, pneumatics, wiring, firmware, checklist |
+| [User guide](user-guide/README.md) | Pilots / maintainers | Operation, network, services, connectors, options, troubleshooting |
 
 [Troubleshooting](user-guide/troubleshooting.md) ·
 [Hardware options](user-guide/hardware-options.md) ·
@@ -28,4 +28,5 @@ warning.
 | Legacy wiki | [openvario.org](https://www.openvario.org/) |
 
 Repository extras: `release_notes/`, `ug_openvario/` (legacy LaTeX),
-`dev_openvario/`. PDF build instructions: [README](../README.md).
+`dev_openvario/`. PDF build instructions:
+[README](https://github.com/Openvario/documentation#readme).

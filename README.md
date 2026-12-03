@@ -11,6 +11,19 @@ The documentation tree is under [`docs/`](docs/):
 
 Tone and language for edits: [`.cursor/rules/documentation-tone.mdc`](.cursor/rules/documentation-tone.mdc).
 
+The Markdown tree is also built as a versioned website with
+[MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and
+[mike](https://github.com/jimporter/mike) (config: [`mkdocs.yml`](mkdocs.yml),
+requirements: [`requirements-site.txt`](requirements-site.txt)):
+
+```sh
+pip install -r requirements-site.txt
+mkdocs serve   # local preview
+```
+
+Pushes to `master` deploy the `latest` version; firmware release tags deploy a
+frozen copy under `/<tag>/` via GitHub Actions.
+
 ## LaTeX PDFs
 
 Legacy LaTeX PDFs require:

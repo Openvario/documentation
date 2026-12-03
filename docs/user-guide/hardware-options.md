@@ -1,6 +1,6 @@
 # Hardware options
 
-[Variants](../manufacturing/variants.md) · [Assembly](../assembly/) ·
+[Variants](../manufacturing/variants.md) · [Assembly](../assembly/README.md) ·
 [Sample installation](../installation/sample-installation.md).
 
 ## Sensorboard
