@@ -51,10 +51,11 @@ Rewrite the entire SD card from the recovery environment. Allow about
 
 Use the same image files as a PC write, from
 [GitHub Releases](https://github.com/Openvario/OpenVario/releases) for current
-firmware. The recovery menu lists only files named `OpenVario-linux*.gz` in
-`openvario/images/` — rename the downloaded image accordingly
-([USB stick layout](usb-stick.md)). Use the FTP 22304 images only to stay on
-that release.
+firmware. Current recovery menus list every `O*V*-*.gz` file in
+`openvario/images/` (`OV-*.img.gz` works as-is); the legacy Cubieboard
+recovery `ov-recovery.itb` from the FTP archive requires the old
+`OpenVario-linux*.gz` naming ([USB stick layout](usb-stick.md)). Use the FTP
+22304 images only to stay on that release.
 
 ## Alternative: rewrite SD on a PC
 

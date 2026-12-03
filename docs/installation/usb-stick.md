@@ -36,11 +36,11 @@ package updates (local `repo/`), and recovery images.
 
 - **Firmware images:** place `.img.gz` files from
   [GitHub Releases](https://github.com/Openvario/OpenVario/releases) in
-  `openvario/images/`. The recovery menu lists only files named
-  `OpenVario-linux*.gz`, so rename the downloaded image, for example
-  `OV-5.1.0-CB2-CH57.img.gz` →
-  `OpenVario-linux-5.1.0-CB2-CH57.img.gz`. The `.wic.bz2` images for the
-  Raspberry CM4 are written to SD on a PC
+  `openvario/images/`. Current recovery menus list every `O*V*-*.gz` file, so
+  `OV-5.1.0-CB2-CH57.img.gz` and the older `OpenVario-linux-*.img.gz` names
+  both work. The legacy Cubieboard recovery `ov-recovery.itb` from the FTP
+  archive only lists `OpenVario-linux*.gz` — rename the image for that one.
+  The `.wic.bz2` images for the Raspberry CM4 are written to SD on a PC
   ([Write the SD card](../installation/write-sd-card.md)); the stick menu
   cannot flash them.
 - **Recovery boot file (Cubieboard classic recovery):** place
