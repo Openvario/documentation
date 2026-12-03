@@ -30,7 +30,5 @@ Without a sensorboard, use an external XCSoar-compatible variometer
 
 Option reference: [Configuration](configuration.md).
 
-Legacy wiki detail:
-[sensord](https://www.openvario.org/doku.php?id=projects:series_00:software:sensord),
-[variod](https://www.openvario.org/doku.php?id=projects:series_00:software:variod),
-[NMEA](https://www.openvario.org/doku.php?id=projects:series_00:software:nmea).
+Background on the daemons and NMEA output:
+[Software Overview](https://openvario.de/html/software.html).

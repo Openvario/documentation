@@ -13,7 +13,6 @@
 | openvario.de | [openvario.de](https://openvario.de/) |
 | Releases | [OpenVario/releases](https://github.com/Openvario/OpenVario/releases) |
 | FTP archive | [ftp.openvario.org](https://ftp.openvario.org/) |
-| Legacy wiki | [openvario.org](https://www.openvario.org/) |
 
 In this repository: [Installation](../installation/README.md),
 [Hardware options](hardware-options.md),

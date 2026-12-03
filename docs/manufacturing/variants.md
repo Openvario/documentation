@@ -12,7 +12,8 @@ The adapter board, housing, and firmware image name change with the panel.
 | Resolution | 1024×600 | 800×480 | 640×480 | 480×272 | 1280×800 |
 | FTP CAD | [pq070/](https://ftp.openvario.org/variants/pq070/) | [ch070/](https://ftp.openvario.org/variants/ch070/) | [57lvds/](https://ftp.openvario.org/variants/57lvds/) | [43rgb/](https://ftp.openvario.org/variants/43rgb/) | — |
 
-Website overview: [variants](https://www.openvario.org/) → project variants table (also in the website repo).
+Website overview with the display variant table:
+[Variants](https://openvario.de/html/variants.html).
 
 ## Firmware image names (5.1.0)
 
