@@ -39,7 +39,7 @@ VARIANTS = {
             (126.22, 3.80, 2.03),
         ],
         "hole_label": "4\u00d7 \u00d82.03 drill",
-        "source": "slice of 5,7_Front_Alu.stl (FTP variants/57lvds)",
+        "source": "slice of 5,7_Front_Alu.stl in docs/files/variants/57lvds/57lvds_housing.zip",
     },
     "43rgb": {
         "title": "OpenVario 4.3\u2033 (43rgb) \u2014 panel cutout",
@@ -54,7 +54,7 @@ VARIANTS = {
             (4.96, 13.24, 2.68),
         ],
         "hole_label": "4\u00d7 \u00d82.68 drill",
-        "source": "slice of Frontcover.stl (FTP variants/43rgb)",
+        "source": "slice of Frontcover.stl in docs/files/variants/43rgb/43rgb_housing.zip",
     },
     "7in-classic": {
         "title": "OpenVario 7\u2033 classic \u2014 panel cutout",
@@ -69,7 +69,7 @@ VARIANTS = {
             (4.90, 5.20, 2.00),
         ],
         "hole_label": "4\u00d7 \u00d82.00 drill",
-        "source": "Openvario_Outside_Dimensions_20141103.dxf (FTP)",
+        "source": "Openvario_Outside_Dimensions_20141103.dxf in docs/files/mechanics.tar.gz",
     },
 }
 

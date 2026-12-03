@@ -42,5 +42,5 @@
 <line x1="158.0" y1="77.0" x2="160.0" y2="77.0"/>
 <text x="161.4" y="52.0" font-size="2.6" text-anchor="middle" transform="rotate(90 161.4 52.0)">50 mm</text></g>
 <text x="20.0" y="114.5" font-size="2.6" class="note">Print at 100 % / “Actual size” (A4, no fit-to-page). Cut along the solid outline; drill the 4 holes on the crosshairs.</text>
-<text x="20.0" y="118.5" font-size="2.4" class="note">Source: slice of Frontcover.stl (FTP variants/43rgb). Numbers: measurements.md. Verify against the physical unit before cutting.</text>
+<text x="20.0" y="118.5" font-size="2.4" class="note">Source: slice of Frontcover.stl in docs/files/variants/43rgb/43rgb_housing.zip. Numbers: measurements.md. Verify against the physical unit before cutting.</text>
 </svg>
