@@ -1,28 +1,51 @@
 # Panel cutout
 
 Housings differ by display size and are not interchangeable. Measure the unit
-to be installed ([Variants](../manufacturing/variants.md)).
+to be installed ([Variants](../manufacturing/variants.md)) before cutting.
 
-**W × H** is the panel aperture (front face). **D** is case depth behind the
-panel. Use the full case depth, not the front-plate thickness alone. Allow
-space for connectors, hoses, and microSD access.
+**W × H** is the front-face aperture of the housing; **D** is the case depth
+behind the panel. Reserve the full case depth — not the front-plate
+thickness alone.
 
-## Dimensions
+## Print the template
 
-Figures are rendered from FTP housing meshes. The red box is the outer
-envelope.
+1. Download the template for the installed variant (table below).
+2. Print it on A4 with **Actual size / 100 %** — never fit-to-page.
+3. Measure the **100 mm bar** on the print; reprint if it deviates.
+4. Check the outline against the physical unit.
+5. Cut along the solid outline and drill the four holes on the crosshairs.
+   Open the cutout slightly ([Tolerance](#tolerance)).
 
-| Variant | STL base | W × H × D (mm) | Figure |
-|---------|----------|----------------|--------|
-| **5.7″** front (cutout) | `5,7_Front_Alu.stl` | **133.4 × 104.8 × 10** | [iso-57lvds-front.png](figures/cutouts/iso-57lvds-front.png) |
-| **5.7″** full 3D-print case | `Front_3D_Print` + `Back_3D_Print` | **≈135 × 126.4 × 62** | [iso-57lvds-case.png](figures/cutouts/iso-57lvds-case.png) |
-| **4.3″** front (cutout) | `Frontcover.stl` | **126.5 × 72.5 × 4.8** | [iso-43rgb-front.png](figures/cutouts/iso-43rgb-front.png) |
-| **4.3″** full case | Frontcover + sideframes + Backpanel | **126.5 × 72.5 × ≈103** | [iso-43rgb.png](figures/cutouts/iso-43rgb.png) |
-| Classic **7″** | Outside_Dimensions DXF (no STL) | **169 × 106.5 × 80.2** | [measurements](figures/cutouts/measurements.md) |
+Each A4 sheet shows the outer cut line, the screen aperture, the drill holes
+on center crosshairs, and the overall dimensions.
 
-SteFly quotes approximately **80 mm** depth for production sheet-metal housings.
-Open 5.7″ 3D-print kit STLs are shallower (≈62 mm). Measure the installed unit.
-CH70/PQ70 housings are not published as STL on FTP.
+| Variant | Front cutout W × H (mm) | Screen aperture (mm) | Drills | Template |
+|---------|--------------------------|----------------------|--------|----------|
+| 5.7″ (57lvds) | 133.40 × 104.83 | 116.95 × 88.03 | 4× Ø2.03 | [PDF](figures/cutouts/cutout-57lvds.pdf) · [SVG](figures/cutouts/cutout-57lvds.svg) |
+| 4.3″ (43rgb) | 126.50 × 72.50 | 100.99 × 59.75 | 4× Ø2.68 | [PDF](figures/cutouts/cutout-43rgb.pdf) · [SVG](figures/cutouts/cutout-43rgb.svg) |
+| 7″ classic | 169.00 × 106.50 | follow the original front frame | 4× Ø2.00 | [PDF](figures/cutouts/cutout-7in-classic.pdf) · [SVG](figures/cutouts/cutout-7in-classic.svg) |
+
+Templates and the detailed numbers in
+[measurements.md](figures/cutouts/measurements.md) are generated from STL/DXF
+slices by
+[tools/make_cutouts.py](https://github.com/Openvario/documentation/blob/master/tools/make_cutouts.py);
+rerun it with `--pdf` after changing the geometry.
+
+## Case depth behind the panel
+
+Allow the full **D**, plus space for connectors, hoses, microSD access, and
+the [panel USB](power.md#panel-usb) extension.
+
+| Housing | D (mm) |
+|---------|--------|
+| 5.7″ aluminium front plate | 10 |
+| 5.7″ open 3D-print kit | ≈62 |
+| 5.7″ production sheet-metal (SteFly) | ≈80 |
+| 4.3″ front plate / full case | 4.8 / ≈103 |
+| Classic 7″ | 80.2 |
+
+CH70/PQ70 housings are not published on the FTP archive — measure the
+installed unit.
 
 ![5.7″ OpenVario photographs](figures/ov-57-photos.png)
 
@@ -30,35 +53,22 @@ CH70/PQ70 housings are not published as STL on FTP.
 
 CAD reference: [FreeCAD model](../files/OV_Flight_Computer.FCStd).
 
-## Templates (1:1)
-
-Print at **100%** scale (do not fit to page). Verify a printed scale bar or
-ruler before cutting. Templates show outer outline, screen aperture, and screw
-centres.
-
-| Variant | Template | Screen (mm) | Screws |
-|---------|----------|-------------|--------|
-| 5.7″ | [cutout-57lvds.svg](figures/cutouts/cutout-57lvds.svg) | 116.95 × 88.03 | 4× Ø≈2.0 |
-| 4.3″ | [cutout-43rgb.svg](figures/cutouts/cutout-43rgb.svg) | 100.99 × 59.75 | 4× Ø≈2.7 |
-| 7″ classic | [cutout-7in-classic.svg](figures/cutouts/cutout-7in-classic.svg) | — | 4× Ø2.0 |
-
-Detailed tables: [measurements.md](figures/cutouts/measurements.md).
-
 ## Tolerance
 
 The CAD outline matches the housing. Open the cutout slightly:
 
 | Practice | Clearance |
 |----------|-----------|
-| SteFly CNC | ≈**0.17 mm** outward mill offset |
-| Typical | ≈**0.15–0.2 mm** per side |
-| Paint after cutting | Additional **0.1–0.3 mm** per side |
+| SteFly CNC | ≈**0.17 mm** outward mill offset |
+| Typical | ≈**0.15–0.2 mm** per side |
+| Paint after cutting | Additional **0.1–0.3 mm** per side |
 
 ## Clearance behind the panel
 
-Use case depth **D** from the full-housing figure. Reserve space for
-connectors, hoses, microSD access, and the
-[panel USB](power.md#panel-usb) extension.
+Keep the space behind the cutout free for the full case depth **D**
+([Case depth](#case-depth-behind-the-panel)) and the
+[panel USB](power.md#panel-usb) jack. Screw centres must match the template;
+do not enlarge the main cutout to correct screw-hole error.
 
 Previous: [System planning](system-planning.md). Next:
 [Power and fuses](power.md) → [Pneumatics](pneumatics.md).

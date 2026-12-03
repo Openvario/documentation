@@ -11,8 +11,8 @@ SteFly ≈0.17 mm outward mill offset).
 | Feature | Value |
 |---------|-------|
 | Outer W × H | 133.40 × 104.83 (`Front_Alu.stl`) |
-| Front plate D | 10.0 ([iso-57lvds-front.png](iso-57lvds-front.png)) |
-| 3D-print case | ≈135 × 126.4 × **62** ([iso-57lvds-case.png](iso-57lvds-case.png)) |
+| Front plate D | 10.0 |
+| 3D-print case | ≈135 × 126.4 × **62** |
 | Production depth (SteFly) | ~**80** (sheet-metal OpenVario class) |
 | Screen aperture | 116.95 × 88.03 at (5.86, 9.69) |
 | Screw holes | 4× Ø2.03 |
@@ -24,8 +24,8 @@ SteFly ≈0.17 mm outward mill offset).
 | Feature | Value |
 |---------|-------|
 | Outer W × H | 126.50 × 72.50 (corner R≈11) |
-| Front plate D | 4.8 ([iso-43rgb-front.png](iso-43rgb-front.png)) |
-| Full case D | **≈103** overall ([iso-43rgb.png](iso-43rgb.png)); sideframe member 88 |
+| Front plate D | 4.8 |
+| Full case D | **≈103** overall; sideframe member 88 |
 | Screen aperture | 100.99 × 59.75 at (12.75, 3.93) |
 | Screw holes | 4× Ø2.68 |
 | Screw centres | (4.96,14.01), (121.46,14.01), (121.46,58.51), (4.96,59.26) |
