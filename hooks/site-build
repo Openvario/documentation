@@ -1,0 +1,14 @@
+#!/bin/sh
+# Refuse a commit that does not pass the strict MkDocs build.
+
+set -e
+cd "$(git rev-parse --show-toplevel)"
+
+MKDOCS=.venv-site/bin/mkdocs
+if ! command -v "$MKDOCS" >/dev/null 2>&1; then
+    MKDOCS=mkdocs
+fi
+
+out=$(mktemp -d)
+trap 'rm -rf "$out"' EXIT
+"$MKDOCS" build --strict --site-dir "$out/site" >/dev/null

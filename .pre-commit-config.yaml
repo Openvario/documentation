@@ -1,0 +1,15 @@
+repos:
+  - repo: https://github.com/rbubley/mirrors-prettier
+    rev: v3.10.1
+    hooks:
+      - id: prettier
+        types_or: [css, markdown, yaml]
+        exclude: ^docs/files/
+  - repo: local
+    hooks:
+      - id: site-build
+        name: MkDocs strict build check
+        entry: hooks/site-build
+        language: system
+        pass_filenames: false
+        files: ^(docs/.*|mkdocs\.yml|requirements-site\.txt)$

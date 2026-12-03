@@ -1,0 +1,100 @@
+site_name: OpenVario Documentation
+site_description: Manufacturing, assembly, installation, and user documentation for the OpenVario flight computer.
+site_url: https://openvario.de/documentation/
+repo_url: https://github.com/Openvario/documentation
+repo_name: Openvario/documentation
+copyright: OpenVario project contributors
+
+theme:
+  name: material
+  language: en
+  # Visual style matched to openvario.de (see docs/stylesheets/openvario.css)
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  font: false
+  palette:
+    scheme: default
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Home: README.md
+  - Manufacturing:
+      - manufacturing/README.md
+      - manufacturing/bill-of-materials.md
+      - manufacturing/schematics-and-pcb.md
+      - manufacturing/variants.md
+      - manufacturing/mechanics.md
+  - Assembly:
+      - assembly/README.md
+  - Installation:
+      - installation/README.md
+      - installation/system-planning.md
+      - installation/panel-cutout.md
+      - installation/power.md
+      - installation/pneumatics.md
+      - installation/sample-installation.md
+      - installation/choose-image.md
+      - installation/write-sd-card.md
+      - installation/first-boot.md
+      - installation/checklist.md
+      - installation/usb-stick.md
+      - installation/update-and-recovery.md
+  - User guide:
+      - user-guide/README.md
+      - user-guide/ov-menu.md
+      - user-guide/wifi.md
+      - user-guide/data-management.md
+      - user-guide/file-transfer.md
+      - user-guide/system-services-and-tools.md
+      - user-guide/audio-vario.md
+      - user-guide/configuration.md
+      - user-guide/hardware-options.md
+      - user-guide/hardware-connectors.md
+      - user-guide/troubleshooting.md
+      - user-guide/further-reading.md
+
+extra_css:
+  - stylesheets/openvario.css
+
+extra:
+  edit_uri: edit/master/
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+
+# Pages under figures/ are assets, not nav entries; they stay reachable by link.
+not_in_nav: |
+  installation/figures/cutouts/README.md
+  installation/figures/cutouts/measurements.md
+
+exclude_docs: |
+  assembly/figures/empty.txt
+
+validation:
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn

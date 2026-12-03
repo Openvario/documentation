@@ -1,0 +1,175 @@
+/*
+ * Visual style matched to openvario.de (style.css):
+ * - slate chrome #3d4d58, link/accent blue #0b5cab
+ * - panel tint #f4f7f8, panel border #dde3e7
+ * - Metropolis for headings/UI, Lora for body text
+ *
+ * Fonts are served locally from assets/fonts/ (Lora: SIL OFL 1.1;
+ * Metropolis: Unlicense/SIL OFL — same files as openvario.de serves).
+ */
+
+@font-face {
+  font-family: "Metropolis";
+  src: url("../assets/fonts/Metropolis-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Metropolis";
+  src: url("../assets/fonts/Metropolis-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("../assets/fonts/lora-v14-latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("../assets/fonts/lora-v14-latin-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("../assets/fonts/lora-v14-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --md-primary-fg-color: #ffffff; /* header bar: white like openvario.de */
+  --md-primary-fg-color--dark: #ffffff;
+  --md-primary-bg-color: #3d4d58; /* text on the white header */
+  --md-accent-fg-color: #0b5cab;
+  --md-typeset-a-color: #0b5cab;
+  --md-footer-bg-color: #f4f7f8;
+  --md-footer-fg-color: #3d4d58;
+}
+
+/* Header: white bar, slate text, hairline border (openvario.de header) */
+.md-header {
+  background: #fff;
+  color: #3d4d58;
+  box-shadow: none;
+  border-bottom: 1px solid #dde3e7;
+}
+
+.md-header__title,
+.md-header__topic,
+.md-header__button {
+  color: #3d4d58;
+}
+
+/* The logo sits in a light-blue box on openvario.de */
+.md-logo {
+  background: hsl(202, 100%, 76%);
+  border-radius: 4px;
+  padding: 0.25rem 0.4rem;
+}
+
+/* Tabs strip: the tinted sub-navigation look */
+.md-tabs {
+  background: #f4f7f8;
+  border-top: 1px solid #dde3e7;
+  color: #3d4d58;
+}
+
+.md-tabs__link {
+  color: #3d4d58;
+  opacity: 0.85;
+}
+
+.md-tabs__link:hover,
+.md-tabs__link--active {
+  color: #0b5cab;
+  opacity: 1;
+}
+
+/* Table headers like openvario.de: grey band, Metropolis */
+.md-typeset table th {
+  background: #eee;
+  font-family: "Metropolis", sans-serif;
+  font-style: normal;
+}
+
+/* Body text: Lora, like openvario.de main content (16px, line-height 1.5) */
+.md-typeset {
+  font-family: "Lora", georgia, serif;
+  line-height: 1.5;
+}
+
+/*
+ * Type scale matched to openvario.de, which uses mostly browser defaults:
+ * h1 1.5em bold, h2 1.5em (default), h3 1.17em (default), h4 1em, all bold
+ * Metropolis. Material's h1 is 2em / weight 400 by default.
+ */
+.md-typeset h1 {
+  font-size: 1.5em;
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset h2 {
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+.md-typeset h3 {
+  font-size: 1.17em;
+  font-weight: 700;
+}
+
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  font-size: 1em;
+  font-weight: 700;
+}
+
+/* Nav strip: openvario.de nav is 0.92rem (~14.7px at 16px root) */
+.md-tabs__link {
+  font-size: 0.74rem;
+}
+
+/* Tables: openvario.de uses 0.9rem (~14.4px) */
+.md-typeset table {
+  font-size: 0.72rem;
+}
+
+/* Headings and chrome: Metropolis */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  font-family: "Metropolis", sans-serif;
+}
+
+.md-header,
+.md-tabs,
+.md-nav,
+.md-footer,
+.md-search__input {
+  font-family: "Metropolis", sans-serif;
+}
+
+/* Code stays mono but keeps site sizing; buttons/labels use Metropolis */
+.md-button,
+.md-badge,
+.md-typeset .admonition-title,
+.md-typeset summary {
+  font-family: "Metropolis", sans-serif;
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297.0mm" height="210.0mm" viewBox="0 0 297.0 210.0">
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#000}.cut{fill:none;stroke:#000;stroke-width:0.25}.aperture{fill:none;stroke:#0568c8;stroke-width:0.25;stroke-dasharray:2 1}.mark{stroke:#000;stroke-width:0.15}.dim{stroke:#000;stroke-width:0.1;fill:#000}.note{fill:#444}.red{fill:#c00;stroke:none}</style>
+<title>OpenVario 7″ classic — panel cutout</title>
+<text x="20.0" y="12" font-size="4" font-weight="bold">OpenVario 7″ classic — panel cutout</text>
+<text x="20.0" y="17.5" font-size="2.6" class="note">Outer cutout 169.00 × 106.50 mm · screen aperture: follow the original front frame · 4× Ø2.00 drill</text>
+<rect class="cut" x="20.0" y="27.0" width="169.0" height="106.5" rx="0.0" ry="0.0"/>
+<circle class="cut" cx="184.10" cy="128.30" r="1.00"/>
+<line class="mark" x1="181.30" y1="128.30" x2="186.90" y2="128.30"/>
+<line class="mark" x1="184.10" y1="125.50" x2="184.10" y2="131.10"/>
+<circle class="cut" cx="24.90" cy="128.30" r="1.00"/>
+<line class="mark" x1="22.10" y1="128.30" x2="27.70" y2="128.30"/>
+<line class="mark" x1="24.90" y1="125.50" x2="24.90" y2="131.10"/>
+<circle class="cut" cx="184.10" cy="32.20" r="1.00"/>
+<line class="mark" x1="181.30" y1="32.20" x2="186.90" y2="32.20"/>
+<line class="mark" x1="184.10" y1="29.40" x2="184.10" y2="35.00"/>
+<circle class="cut" cx="24.90" cy="32.20" r="1.00"/>
+<line class="mark" x1="22.10" y1="32.20" x2="27.70" y2="32.20"/>
+<line class="mark" x1="24.90" y1="29.40" x2="24.90" y2="35.00"/>
+<g class="dim" font-size="2.6"><line x1="20.0" y1="24.5" x2="189.0" y2="24.5"/><line x1="20.0" y1="23.3" x2="20.0" y2="25.7"/><line x1="189.0" y1="23.3" x2="189.0" y2="25.7"/><text x="104.5" y="23.5" text-anchor="middle">169.00 mm</text></g>
+<g class="dim" font-size="2.6"><line x1="192.5" y1="27.0" x2="192.5" y2="133.5"/><line x1="191.3" y1="27.0" x2="193.7" y2="27.0"/><line x1="191.3" y1="133.5" x2="193.7" y2="133.5"/><text x="193.7" y="80.25" font-size="2.6" text-anchor="middle" transform="rotate(90 193.7 80.25)">106.50 mm</text></g>
+<g class="dim" font-size="2.6"><line x1="20.0" y1="141.5" x2="120.0" y2="141.5" stroke-width="0.3"/>
+<line x1="20.0" y1="139.5" x2="20.0" y2="141.5"/>
+<line x1="30.0" y1="140.3" x2="30.0" y2="141.5"/>
+<line x1="40.0" y1="140.3" x2="40.0" y2="141.5"/>
+<line x1="50.0" y1="140.3" x2="50.0" y2="141.5"/>
+<line x1="60.0" y1="140.3" x2="60.0" y2="141.5"/>
+<line x1="70.0" y1="139.5" x2="70.0" y2="141.5"/>
+<line x1="80.0" y1="140.3" x2="80.0" y2="141.5"/>
+<line x1="90.0" y1="140.3" x2="90.0" y2="141.5"/>
+<line x1="100.0" y1="140.3" x2="100.0" y2="141.5"/>
+<line x1="110.0" y1="140.3" x2="110.0" y2="141.5"/>
+<line x1="120.0" y1="139.5" x2="120.0" y2="141.5"/>
+<text x="70.0" y="144.7" text-anchor="middle">100 mm — measure this bar after printing; reprint at 100 % if it deviates</text></g>
+<g class="dim" font-size="2.6"><line x1="202.5" y1="27.0" x2="202.5" y2="77.0" stroke-width="0.3"/>
+<line x1="200.5" y1="27.0" x2="202.5" y2="27.0"/>
+<line x1="201.3" y1="37.0" x2="202.5" y2="37.0"/>
+<line x1="201.3" y1="47.0" x2="202.5" y2="47.0"/>
+<line x1="201.3" y1="57.0" x2="202.5" y2="57.0"/>
+<line x1="201.3" y1="67.0" x2="202.5" y2="67.0"/>
+<line x1="200.5" y1="77.0" x2="202.5" y2="77.0"/>
+<text x="203.9" y="52.0" font-size="2.6" text-anchor="middle" transform="rotate(90 203.9 52.0)">50 mm</text></g>
+<text x="20.0" y="148.5" font-size="2.6" class="note">Print at 100 % / “Actual size” (A4, no fit-to-page). Cut along the solid outline; drill the 4 holes on the crosshairs.</text>
+<text x="20.0" y="152.5" font-size="2.4" class="note">Source: Openvario_Outside_Dimensions_20141103.dxf in docs/files/mechanics.tar.gz. Numbers: measurements.md. Verify against the physical unit before cutting.</text>
+</svg>

@@ -1,0 +1,30 @@
+name: Deploy to FTP
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    if: github.repository == 'Openvario/documentation'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-site.txt
+      - name: Build the site
+        run: |
+          pip install -r requirements-site.txt
+          mkdocs build --strict --site-dir site
+      - name: Upload
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USER }}
+          password: ${{ secrets.FTP_PWD }}
+          local-dir: ./site/
+          server-dir: ./documentation/

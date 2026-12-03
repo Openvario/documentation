@@ -1,0 +1,31 @@
+Value,Part,Part Count,Vendor,Vendor P/N
+Sensorboard,,,,
+1uF,"C1-C8,C18",9,Farnell,2320857
+100nF,"C9,C12-C17,C20",9,Farnell,644249
+2.2nF,C10,1,Farnell,1759235
+10nF,C11,1,Farnell,1759246
+0.33uF,C19,1,Farnell,1759153
+10K,"R1,R2",2,Farnell,1575900
+20K,"R3,R4",2,Farnell,1652954
+Ferrite,L1-L4,4,Farnell,2292410
+RJ11,J2,1,Farnell,1642040
+Klinke,J3,1,Farnell,1216980
+Cinch,J4,1,Farnell,1280698
+DS2482-100,U10,1,Farnell,1593289
+1K I2C Serial EEPROM,U11,1,Farnell,1296569
+MS5611,,2,Ebay,http://www.ebay.fr/itm/MS5611-Pressure-Altimeter-Barometric-sensor-IC-/280919330455
+MPU9150,,1,Ebay,http://www.ebay.fr/itm/MPU9150-Invensense-sensor-IC-MPU6050-AK8975-/271211232465
+AMS-5915-0050-D,,1,AMSYS,http://www.amsys.de
+AS1360,,4,AMS,
+AS1701,,1,AMS,
+Plastic Cover,,1,P.H.,"Make from 1/2"" POM sheet"
+M2x16 Screw,,8,MBL,
+M2 Nut,,8,MBL,
+Brass Tube 3mm,,2,MBL,
+Tube fitting M5,,3,www.droh.de,http://www.droh.de/artikel/vbm-20-18-605-schlauchtuelle-m5-gewinde/
+Sealant,,AR,MBL,
+Silicone Tubing,,AR,MBL,
+2x05 Socket Header,,1,Ebay,http://www.ebay.com/itm/10-pcs-2-X-5-10-pin-2-54-IDC-Socket-Box-header-connector-straight-/180970978706
+2x05 Cable Plug,,2,Ebay,http://www.ebay.com/itm/10pc-2x5pin-10pin-2-54mm-IDC-Cable-Plug-Connector-UL-RoHS-Taiwan-/130403129783
+2x05 Cable,,1,Neuhold,Neuhold
+PCB,,1,Seedstudio?,

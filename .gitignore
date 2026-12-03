@@ -1,4 +1,5 @@
 output/
+site/
 figures/*.pdf
 
 *.log
@@ -7,4 +8,9 @@ figures/*.pdf
 *.aux
 *.pdf
 *.gz
+
+# Vendored hardware assets from the FTP archive
+!docs/files/**
+!docs/installation/figures/cutouts/*.pdf
 *.out
+.venv-site/
