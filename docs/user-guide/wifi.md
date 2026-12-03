@@ -8,7 +8,7 @@ current images.
 
 | Platform | Radio |
 |----------|--------|
-| **Cubieboard 2** | No onboard Wi‑Fi — USB adapter (supported chipset and firmware) or phone tethering |
+| **Cubieboard 2** | No onboard Wi‑Fi; use a USB adapter (supported chipset and firmware) or phone tethering |
 | **CM4** | Onboard Wi‑Fi; USB adapter also supported |
 
 Hot-plug keeps a stable `wlan*` name (`openvario-wifi-link`).
@@ -39,7 +39,7 @@ Cubieboard images use ConnMan. CM4 images use NetworkManager.
 - Enter the passphrase with the touchscreen or a keyboard, not the joystick alone.
 - HTTPS requires a valid system clock (wait for sync or set time).
 - CM4: the internal antenna adjacent to the LVDS bridge can cause display
-  flicker — use `dtparam=ant2` with an external antenna (issue #417).
+  flicker; use `dtparam=ant2` with an external antenna (issue #417).
 
 ## USB tethering
 

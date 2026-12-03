@@ -23,8 +23,8 @@ combine TEK with uncompensated static.
 2. After initial flights, calibrate pressure sensors
    ([System Tools](../user-guide/system-services-and-tools.md)).
 3. Wrong TEK or audio with working GPS/FLARM points to the plumbing
-   or to Device A (OpenVario TCP **4352**) —
-   [Troubleshooting](../user-guide/troubleshooting.md).
+   or to Device A (OpenVario TCP **4352**);
+   see [Troubleshooting](../user-guide/troubleshooting.md).
 
 ## Next
 

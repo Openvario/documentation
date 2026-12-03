@@ -10,12 +10,12 @@ write ([Write the SD card](../installation/write-sd-card.md)), or
 
 Recalibrate and set rotation ([First boot](../installation/first-boot.md),
 [System Tools](system-services-and-tools.md)). Portrait calibration fails on
-some panels (issue #451) — use landscape. Check
+some panels (issue #451); use landscape. Check
 [input configuration](hardware-options.md).
 
 ## SSH connection refused
 
-Dropbear is disabled by default — enable in
+Dropbear is disabled by default. Enable it in
 [System Services](system-services-and-tools.md). An IP address is required
 ([Wi‑Fi](wifi.md)).
 

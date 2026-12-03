@@ -13,10 +13,10 @@ Confirm against the spreadsheet for the board revision:
 
 - Cubieboard 2 or CM4
 - Adapter board for the display
-- Sensorboard (optional — [Hardware options](../user-guide/hardware-options.md))
+- Sensorboard (optional; see [Hardware options](../user-guide/hardware-options.md))
 - Connectorboard (RJ45, power, audio)
 - Case / plates, LCD + touch, hose barbs, speaker (4–32 Ω)
-- Fuses: **1.5 A** main, **500 mA**/RJ45 — [Power](../installation/power.md)
+- Fuses: **1.5 A** main, **500 mA**/RJ45 ([Power](../installation/power.md))
 
 [Schematics](schematics-and-pcb.md) · [Assembly](../assembly/) ·
 [Connectors](../user-guide/hardware-connectors.md)

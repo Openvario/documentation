@@ -2,10 +2,10 @@
 
 Two methods are available on current OpenVario images:
 
-1. **XCSoar Data Management** — import, export, backup, and restore
+1. **XCSoar Data Management**: import, export, backup, and restore
    ([Data Management](data-management.md)). Use this on XCSoar 7.45+ (5.x
    images).
-2. **USB stick with OVMenu / transfer scripts** — classic `openvario/…`
+2. **USB stick with OVMenu / transfer scripts**: classic `openvario/…`
    directory tree. Required for OpenSoar workflows, recovery sticks, and older
    images.
 

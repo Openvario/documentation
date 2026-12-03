@@ -19,7 +19,7 @@ sensorboard is fitted.
 | Cinch (SPK) | Speaker 4–32 Ω |
 | RJ12 (I2C) | Power + I2C external sensor |
 | 3.5 mm (1W) | One-wire temperature probe |
-| 2× USB | Sticks, Wi‑Fi, Stick Remote — extend one to the [panel](../installation/power.md#panel-usb) |
+| 2× USB | Sticks, Wi‑Fi, Stick Remote; extend one to the [panel](../installation/power.md#panel-usb) |
 | microSD slot | Cubieboard card access |
 | Ptot / Pstat / Ptek | Pitot / static / TEK ([Pneumatics](../installation/pneumatics.md)) |
 
@@ -37,7 +37,7 @@ peers on a 1:1 cable.
 | 7–8 | GND |
 
 Not every peer is IGC; some must not take +12 V on 1–2. Each jack is a
-`ttyS*` in XCSoar **Devices** — mapping depends on board revision; label the
+`ttyS*` in XCSoar **Devices**. Mapping depends on board revision; label the
 jack and check the NMEA monitor.
 
 ## 4.3″ variant (legacy user-guide figures)

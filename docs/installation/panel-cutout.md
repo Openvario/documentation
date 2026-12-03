@@ -1,7 +1,7 @@
 # Panel cutout
 
 Housings differ by display size and are not interchangeable. Measure the unit
-to be installed — [Variants](../manufacturing/variants.md).
+to be installed ([Variants](../manufacturing/variants.md)).
 
 **W × H** is the panel aperture (front face). **D** is case depth behind the
 panel. Use the full case depth, not the front-plate thickness alone. Allow

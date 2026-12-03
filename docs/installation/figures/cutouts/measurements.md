@@ -2,7 +2,7 @@
 
 Origin: bottom-left of outer front-frame envelope. From FTP STL/DXF.
 
-These are **nominal housing outlines**. For panel openings add clearance —
+These are **nominal housing outlines**. For panel openings add clearance;
 see [Tolerance](../../panel-cutout.md#tolerance) (≈0.15–0.2 mm per side;
 SteFly ≈0.17 mm outward mill offset).
 

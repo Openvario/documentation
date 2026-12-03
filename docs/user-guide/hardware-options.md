@@ -37,8 +37,8 @@ second display. Without a sensorboard, the external unit is the variometer.
 
 | Item | Notes |
 |------|--------|
-| **Cubieboard 2 / CM4** | Different images — [Choose an image](../installation/choose-image.md). Cubieboard: USB Wi‑Fi. CM4: onboard Wi‑Fi; prefer external antenna / `dtparam=ant2` (issue #417). |
-| **Panel size** | Same connector concept; housing and image name change — [Variants](../manufacturing/variants.md). |
+| **Cubieboard 2 / CM4** | Different images ([Choose an image](../installation/choose-image.md)). Cubieboard: USB Wi‑Fi. CM4: onboard Wi‑Fi; prefer external antenna / `dtparam=ant2` (issue #417). |
+| **Panel size** | Same connector concept; housing and image name change ([Variants](../manufacturing/variants.md)). |
 
 ## Input
 
@@ -53,5 +53,5 @@ Touch, rotary, and Stick Remote work together. Fit a
 
 ## Connectivity and audio
 
-Wi‑Fi / tethering: XCSoar **Network** — [Wi‑Fi](wifi.md).
+Wi‑Fi / tethering: XCSoar **Network** ([Wi‑Fi](wifi.md)).
 Sound: [Audio vario](audio-vario.md).

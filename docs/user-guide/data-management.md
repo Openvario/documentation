@@ -66,6 +66,6 @@ Restore overwrites matching files. Take a backup first to keep the current data.
 The classic `openvario/upload/…` and `openvario/download/…` tree (see
 [File transfer](file-transfer.md) and
 [USB stick](../installation/usb-stick.md)) remains available via OVMenu /
-transfer scripts. On XCSoar 5.x images, use **Import data**,
+transfer scripts. On OpenVario 5.x images, use **Import data**,
 **Export flights**, and **Backup manager**. They copy to and from the mounted
 stick and put files in the matching directories.

@@ -25,7 +25,7 @@ Updates: [Update and recovery](../installation/update-and-recovery.md).
 
 On 5.x images, set these in the flight application:
 
-- [Wi‑Fi](wifi.md) — **Network**
+- [Wi‑Fi](wifi.md): **Network**
 - [Data Management](data-management.md)
 - [System Services and Tools](system-services-and-tools.md)
 - [Troubleshooting](troubleshooting.md)

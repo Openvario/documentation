@@ -25,16 +25,16 @@ peer-device wiring, firmware selection, and initial configuration.
 
 ## Contents
 
-1. [System planning](system-planning.md) — dimensions, current, location
-2. [Panel cutout](panel-cutout.md) — templates, depth, tolerance
-3. [Power and fuses](power.md) — aircraft supply, accessory +12 V, panel USB
-4. [Pneumatics](pneumatics.md) — static, TEK, and pitot (sensorboard)
-5. [Sample installation](sample-installation.md) — example system and XCSoar Devices
-6. [Hardware connectors](../user-guide/hardware-connectors.md) — back-panel pinouts
-7. [Hardware options](../user-guide/hardware-options.md) — sensorboard, inputs, peers
+1. [System planning](system-planning.md): dimensions, current, location
+2. [Panel cutout](panel-cutout.md): templates, depth, tolerance
+3. [Power and fuses](power.md): aircraft supply, accessory +12 V, panel USB
+4. [Pneumatics](pneumatics.md): static, TEK, and pitot (sensorboard)
+5. [Sample installation](sample-installation.md): example system and XCSoar Devices
+6. [Hardware connectors](../user-guide/hardware-connectors.md): back-panel pinouts
+7. [Hardware options](../user-guide/hardware-options.md): sensorboard, inputs, peers
 8. [Choose an image](choose-image.md)
 9. [Write the SD card](write-sd-card.md)
-10. [First boot](first-boot.md) — touch calibration and display rotation
+10. [First boot](first-boot.md): touch calibration and display rotation
 11. [Installation checklist](checklist.md)
 12. [USB stick layout](usb-stick.md)
 13. [Update and recovery](update-and-recovery.md)
@@ -46,7 +46,7 @@ peer-device wiring, firmware selection, and initial configuration.
    rotation ([First boot](first-boot.md)). If the image is missing or incorrect:
    [Choose an image](choose-image.md), then [Write the SD card](write-sd-card.md).
 2. [System planning](system-planning.md)
-3. [Panel cutout](panel-cutout.md) — print the 1:1 template for the installed
+3. [Panel cutout](panel-cutout.md): print the 1:1 template for the installed
    size; allow machining clearance and depth for connectors and hoses
 4. Electrical and pneumatic work: [Power](power.md),
    [Pneumatics](pneumatics.md) if applicable, peer serial connections

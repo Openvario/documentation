@@ -30,7 +30,7 @@ flowchart LR
 ## Panel USB
 
 Extend one USB port to the panel for storage devices, network adapters, Stick
-Remote, or keyboard — [Power](power.md#panel-usb).
+Remote, or keyboard ([Power](power.md#panel-usb)).
 
 ## XCSoar Devices
 
