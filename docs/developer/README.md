@@ -4,6 +4,12 @@ This section covers building the OpenVario software image and the release
 rules the build and the on-device upgrade tooling depend on:
 
 - [Building a software image](build-image.md) — the Docker-based Yocto build
+- [How the layer extends Yocto](yocto-structure.md) — where distro policy,
+  machines, kernel config, and packages live in meta-openvario
+- [Sensord and variod](daemons.md) — the air-data daemons and their
+  configuration
+- [OpenVario protocol](protocol.md) — the `$POV` NMEA sentences between
+  sensord, variod, and XCSoar
 - [Release rules](release-rules.md) — image file names, version scheme, and
   what `fw-upgrade.sh` expects
 - [Repositories](repositories.md) — what lives where across the project
