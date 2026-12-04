@@ -6,6 +6,8 @@ rules the build and the on-device upgrade tooling depend on:
 - [Building a software image](build-image.md) — the Docker-based Yocto build
 - [How the layer extends Yocto](yocto-structure.md) — where distro policy,
   machines, kernel config, and packages live in meta-openvario
+- [System layout](system-layout.md) — partitions, boot flow, data
+  storage, and the scripts on the device
 - [Sensord and variod](daemons.md) — the air-data daemons and their
   configuration
 - [OpenVario protocol](protocol.md) — the `$POV` NMEA sentences between
