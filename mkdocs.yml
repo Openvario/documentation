@@ -64,9 +64,11 @@ nav:
       - developer/README.md
       - developer/build-image.md
       - developer/yocto-structure.md
+      - developer/images.md
       - developer/system-layout.md
       - developer/daemons.md
       - developer/protocol.md
+      - developer/settings-and-persistence.md
       - developer/release-rules.md
       - developer/repositories.md
 
